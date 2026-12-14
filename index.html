@@ -48,8 +48,8 @@
 
     <h2>Como instalar no celular</h2>
     <ol>
-      <li>Conecte o celular no <b>mesmo Wi-Fi</b> deste PC.</li>
-      <li>Abra este link no navegador do celular e toque em <b>BAIXAR APK</b>.</li>
+      <li>Abra este link no navegador do celular (Wi-Fi ou dados moveis).</li>
+      <li>Toque em <b>BAIXAR APK</b> e espere o download terminar.</li>
       <li>Se o Android pedir, permita <b>"instalar de fontes desconhecidas"</b> para o navegador.</li>
       <li>Abra o arquivo baixado e instale. Se ja existir, ele atualiza por cima.</li>
     </ol>
@@ -72,20 +72,10 @@
     </ul>
 
     <div class="note">
-      O APK e sempre o mesmo link. Este servidor entrega a versao mais recente que
-      estiver na pasta <b>apk</b> do PC. Mantenha o PC ligado enquanto estiver jogando.
+      Este e o <b>link fixo</b> do jogo. O botao sempre entrega a versao mais recente publicada,
+      e o mesmo endereco continua valendo nas proximas atualizacoes.
     </div>
-    <p class="foot">Servidor local do projeto - sem anuncios, sem contas.</p>
+    <p class="foot">Cidade Aberta 3D - sem anuncios, sem contas.</p>
   </main>
-
-  <script>
-    fetch('versao.json', { cache: 'no-store' })
-      .then(function (r) { return r.json(); })
-      .then(function (d) {
-        if (d.versao) document.getElementById('ver').textContent = 'versao ' + d.versao;
-        if (d.tamanho_mb) document.getElementById('size').textContent = 'Android 6.0+ Â· ' + d.tamanho_mb + ' MB Â· ' + (d.data || '');
-      })
-      .catch(function () {});
-  </script>
 </body>
 </html>
